@@ -1,0 +1,58 @@
+[
+  {
+    "input_text": "砂岩层位于泥岩层上部，与页岩层相接。",
+    "contrastive_samples": {
+      "governing_knowledge": "空间关系规律-反对称性",
+      "positive_sample": "泥岩层位于砂岩层下部，与其上下对应。",
+      "negative_sample": "砂岩层位于泥岩层上部，泥岩层也位于砂岩层上部。"
+    }
+  },
+  {
+    "input_text": "泥岩层位于页岩层上部，与灰岩层相接。",
+    "contrastive_samples": {
+      "governing_knowledge": "空间关系规律-反对称性",
+      "positive_sample": "页岩层位于泥岩层下部，与其上下对应。",
+      "negative_sample": "泥岩层位于页岩层上部，页岩层也位于泥岩层上部。"
+    }
+  },
+  {
+    "input_text": "页岩层位于灰岩层上部。",
+    "contrastive_samples": {
+      "governing_knowledge": "空间关系规律-反对称性",
+      "positive_sample": "灰岩层位于页岩层下部，与其上下对应。",
+      "negative_sample": "页岩层位于灰岩层上部，灰岩层也位于页岩层上部。"
+    }
+  },
+  {
+    "input_text": "灰岩层位于砾岩层上部，与板岩层相接。",
+    "contrastive_samples": {
+      "governing_knowledge": "空间关系规律-反对称性",
+      "positive_sample": "砾岩层位于灰岩层下部，与其上下对应。",
+      "negative_sample": "灰岩层位于砾岩层上部，砾岩层也位于灰岩层上部。"
+    }
+  },
+  {
+    "input_text": "砾岩层位于板岩层上部，与玄武岩层相接。",
+    "contrastive_samples": {
+      "governing_knowledge": "空间关系规律-反对称性",
+      "positive_sample": "板岩层位于砾岩层下部，与其上下对应。",
+      "negative_sample": "砾岩层位于板岩层上部，板岩层也位于砾岩层上部。"
+    }
+  },
+  {
+    "input_text": "板岩层位于玄武岩层上部。",
+    "contrastive_samples": {
+      "governing_knowledge": "空间关系规律-反对称性",
+      "positive_sample": "玄武岩层位于板岩层下部，与其上下对应。",
+      "negative_sample": "板岩层位于玄武岩层上部，玄武岩层也位于板岩层上部。"
+    }
+  },
+  {
+    "input_text": "砂岩层在泥岩层之上，泥岩层形成较早。",
+    "contrastive_samples": {
+      "governing_knowledge": "地质定律-地层叠覆律",
+      "positive_sample": "泥岩层在砂岩层之下，形成较早。",
+      "negative_sample": "泥岩层在砂岩层之下，形成较晚。"
+    }
+  }
+]

@@ -1,0 +1,5 @@
+{
+  "base": "base.json",
+  "action": "stage1",
+  "out": "outputs/stages"
+}

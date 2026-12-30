@@ -1,0 +1,6 @@
+{"id": "synthetic-0", "text": "砂岩层位于泥岩层上部，与页岩层相接。", "entities": [[0, 3, "Entity"], [5, 8, "Entity"], [12, 15, "Entity"]], "gold": [{"head": [0, 3], "tail": [5, 8], "relation": "上部", "qualifiers": [{"entity": [12, 15], "relation": "相接"}]}]}
+{"id": "synthetic-1", "text": "泥岩层位于页岩层上部，与灰岩层相接。", "entities": [[0, 3, "Entity"], [5, 8, "Entity"], [12, 15, "Entity"]], "gold": [{"head": [0, 3], "tail": [5, 8], "relation": "上部", "qualifiers": [{"entity": [12, 15], "relation": "相接"}]}]}
+{"id": "synthetic-2", "text": "页岩层位于灰岩层上部。", "entities": [[0, 3, "Entity"], [5, 8, "Entity"]], "gold": [{"head": [0, 3], "tail": [5, 8], "relation": "上部", "qualifiers": []}]}
+{"id": "synthetic-3", "text": "灰岩层位于砾岩层上部，与板岩层相接。", "entities": [[0, 3, "Entity"], [5, 8, "Entity"], [12, 15, "Entity"]], "gold": [{"head": [0, 3], "tail": [5, 8], "relation": "上部", "qualifiers": [{"entity": [12, 15], "relation": "相接"}]}]}
+{"id": "synthetic-4", "text": "砾岩层位于板岩层上部，与玄武岩层相接。", "entities": [[0, 3, "Entity"], [5, 8, "Entity"], [12, 16, "Entity"]], "gold": [{"head": [0, 3], "tail": [5, 8], "relation": "上部", "qualifiers": [{"entity": [12, 16], "relation": "相接"}]}]}
+{"id": "synthetic-5", "text": "板岩层位于玄武岩层上部。", "entities": [[0, 3, "Entity"], [5, 9, "Entity"]], "gold": [{"head": [0, 3], "tail": [5, 9], "relation": "上部", "qualifiers": []}]}

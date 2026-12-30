@@ -1,0 +1,11 @@
+name: geokcl
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - torch==2.8.0
+      - transformers==4.57.1
+      - safetensors>=0.4.3
+      - numpy>=1.26,<3

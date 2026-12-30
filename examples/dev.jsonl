@@ -1,0 +1,2 @@
+{"id": "synthetic-6", "text": "玄武岩层位于花岗岩层上部，与变质岩层相接。", "entities": [[0, 4, "Entity"], [6, 10, "Entity"], [14, 18, "Entity"]], "gold": [{"head": [0, 4], "tail": [6, 10], "relation": "上部", "qualifiers": [{"entity": [14, 18], "relation": "相接"}]}]}
+{"id": "synthetic-7", "text": "花岗岩层位于变质岩层上部，与凝灰岩层相接。", "entities": [[0, 4, "Entity"], [6, 10, "Entity"], [14, 18, "Entity"]], "gold": [{"head": [0, 4], "tail": [6, 10], "relation": "上部", "qualifiers": [{"entity": [14, 18], "relation": "相接"}]}]}

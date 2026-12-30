@@ -1,0 +1,5 @@
+{
+  "base": "base.json",
+  "action": "full",
+  "out": "outputs/full"
+}

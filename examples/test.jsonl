@@ -1,0 +1,2 @@
+{"id": "synthetic-8", "text": "变质岩层位于凝灰岩层上部。", "entities": [[0, 4, "Entity"], [6, 10, "Entity"]], "gold": [{"head": [0, 4], "tail": [6, 10], "relation": "上部", "qualifiers": []}]}
+{"id": "synthetic-9", "text": "凝灰岩层位于粉砂岩层上部，与白云岩层相接。", "entities": [[0, 4, "Entity"], [6, 10, "Entity"], [14, 18, "Entity"]], "gold": [{"head": [0, 4], "tail": [6, 10], "relation": "上部", "qualifiers": [{"entity": [14, 18], "relation": "相接"}]}]}

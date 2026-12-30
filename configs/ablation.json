@@ -1,0 +1,12 @@
+{
+  "base": "base.json",
+  "action": "ablation",
+  "out": "outputs/ablation",
+  "variants": [
+    "full",
+    "without_relation",
+    "without_knowledge",
+    "without_laws",
+    "without_spatial"
+  ]
+}

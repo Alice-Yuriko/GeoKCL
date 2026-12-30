@@ -1,0 +1,21 @@
+{
+  "base": "base.json",
+  "action": "smoke",
+  "tiny": true,
+  "train": "examples/train.jsonl",
+  "dev": "examples/dev.jsonl",
+  "test": "examples/test.jsonl",
+  "knowledge": "examples/knowledge.json",
+  "labels": "examples/label.json",
+  "stage1_batch": 8,
+  "stage2_batch": 8,
+  "epochs1": 1,
+  "epochs2": 1,
+  "knowledge_batch": 2,
+  "max_steps": 2,
+  "negative_rules": 2,
+  "out": "outputs/smoke",
+  "max_length": 96,
+  "heads": 4,
+  "projection": 16
+}

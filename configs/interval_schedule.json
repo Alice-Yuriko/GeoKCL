@@ -1,0 +1,11 @@
+{
+  "base": "full.json",
+  "features": "geox",
+  "negative_rules": 8,
+  "interval": 3,
+  "tau_kcl": 0.07,
+  "stage1_batch": 36,
+  "stage2_batch": 36,
+  "decode": "mean_logprob",
+  "out": "outputs/geox_schedule"
+}

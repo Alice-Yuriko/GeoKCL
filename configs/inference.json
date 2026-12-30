@@ -1,0 +1,6 @@
+{
+  "base": "base.json",
+  "action": "inference",
+  "out": "outputs/inference",
+  "entity_mode": "raw"
+}
